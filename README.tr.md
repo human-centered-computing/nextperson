@@ -4,7 +4,14 @@
 
 ## Amaç
 
-NextPerson, NextLife ekosisteminde farklı kurum ve servislerde bulunan kişiye ait bilgileri kişi merkezli, birleşik bir görünümde erişilebilir kılan bağımsız bilgi erişimi ve entegrasyon modülüdür.
+**NextPerson, insanla ilgili tüm bilgilerin bir araya getirildiği bağımsız NextLife modülüdür.** Yetkili kurumlar, servisler ve diğer modüllerdeki kişi bilgilerinin tek noktada toplandığı, kişi merkezli bilgi ve erişim merkezidir; yalnızca temel profil veya kişi dizini değildir.
+
+## Bilgi kapsamı (tasarım)
+
+- Yetkili kaynaklardan erişilebilen insanla ilgili tüm bilgiler: temel profil ve ilişkiler, kurumsal üyelikler, eğitim, çalışma hayatı, görevler, projeler, katkılar, belgeler, geri bildirimler, hizmet geçmişi ve diğer ilgili alan kayıtları. Liste genişletilebilir; hiçbir veri kategorisi varsayılan olarak toplanmaz veya açıklanmaz.
+- Kişi, NextID ile kimliği doğrulandıktan ve gerekli yetkilendirme yapıldıktan sonra kendisine ait erişilebilir bilgileri tek noktadan görebilir. Kurumsal veya vekâlete dayalı erişim onaylanan amaç ve alanlarla sınırlıdır.
+- NextPerson, dağıtık kayıtları doğrulanmış kişi referanslarıyla eşleyerek bütünleştirir. Zamanlanmış veri toplama veya kayıt gerekiyorsa onaylı kaynak arayüzleri (uygun olduğunda NextIntegration/NextCollect) kullanılır; kaynak sahipliği, veri kökeni, güncellik ve düzeltme yolları korunur. Yalnızca gerekçelendirilen bilgiler saklanır; kimlik doğrulama bilgileri NextID'de, alana özgü esas kayıtlar kaynak sistemlerde kalır.
+- Ortak çok kurumlu NextID ve kurumun kendi NextID'si kurulumlarının ikisini destekler; varsayılan küresel kimlik, ad veya e-posta eşleşmesi yerine doğrulanmış sağlayıcı/kurum kapsamlı tanımlayıcılar ve eşlemeler kullanır. Kurumlar arası yetkisiz açıklama engellenir.
 
 ## Sorumluluk sınırları
 
