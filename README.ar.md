@@ -1,3 +1,5 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextPer**NextPerson هي وحدة NextLife المستقلة التي تُجمع فيها كل المعلومات المتعلقة بالشخص.** وهي مركز موحد للمعلومات والوصول المتمحور حول الشخص عبر المؤسسات والخدمات والوحدات المصرح بها، وليست مجرد ملف شخصي أساسي أو دليل أشخاص.
 
 ## نطاق المعلومات (تصميم)
